@@ -38,6 +38,8 @@ npm run preview
 
 Application is using environment variables. You have to define:
 
+- PORT on which the server will run locally, default: 3000
+- API_KEY (to access application's REST API)
 - EASY_ROUTER_HOST
 - EASY_ROUTER_LOGIN
 - EASY_ROUTER_PASSWORD
